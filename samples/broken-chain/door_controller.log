@@ -1,0 +1,7 @@
+2026-11-07 08:12:45 [INFO] door=MAIN-ENTRANCE badge=E-1007 user=k.ates action=OPEN
+2026-11-07 08:25:11 [INFO] door=MAIN-ENTRANCE badge=E-1042 user=s.aydin action=OPEN
+2026-11-07 09:02:14 [INFO] door=SERVER-ROOM badge=E-1007 user=k.ates action=OPEN
+2026-11-07 11:47:31 [WARN] door=ARCHIVE badge=E-1019 user=b.celik action=DENIED
+2026-11-07 22:41:09 [INFO] door=SERVER-ROOM badge=E-1042 user=s.aydin action=OPEN
+2026-11-07 22:41:39 [WARN] door=SERVER-ROOM sensor=held-open duration=30s
+2026-11-07 23:06:53 [INFO] door=MAIN-ENTRANCE badge=E-1042 user=s.aydin action=EXIT

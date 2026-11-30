@@ -1,0 +1,11 @@
+DELİL ZİNCİRİ TUTANAĞI (CHAIN OF CUSTODY) — ÖRNEK VERİ
+Vaka: Sunucu odası yetkisiz erişim
+El koyan: Kurgusal Memur K. Ören  |  Tarih: 2026-11-08 10:15 UTC
+Algoritma: SHA-256
+
+b51ecd6023099792df53fced90fcc06d599d06d367e293259fb584c3b03ec0f4  contract_signed.pdf
+c89bc51d62205cb29d06a2baa21585bf11839c67e845cbd2b84025996901e68a  cctv_frame_0412.png
+12022e2e6feb5cccb104d3225863d7085077d9b7ce9418416dd489c1a085cd43  badge_access.csv
+7f91df710bca4078c95742c83721f84a8bb5b8cf9554a3185609839fcab0af63  door_controller.log
+
+Not: Dosyalar el konulduğu anda hash'lenmiş ve mühürlü kutuya konmuştur.

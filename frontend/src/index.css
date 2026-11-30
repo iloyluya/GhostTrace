@@ -1,0 +1,88 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  /* Grafik rolleri — referans paletin karanlık mod adımları (sabit sıra) */
+  --series-1: #3987e5;
+  --series-2: #d95926;
+  --series-3: #199e70;
+  --series-4: #c98500;
+  --series-5: #d55181;
+  --series-6: #0ca30c;
+  --series-7: #9085e9;
+  --series-8: #e66767;
+  /* Durum renkleri (rezerve; her zaman etiketle birlikte) */
+  --status-critical: #f43f5e;
+  --status-serious: #f97316;
+  --status-warning: #f59e0b;
+  --status-good: #2dd4bf;
+  --chart-grid: #1b2840;
+  --chart-axis: #5c6b88;
+  --surface: #0b1222;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  @apply bg-ink-950 text-slate-200 font-sans antialiased;
+  background-image:
+    radial-gradient(circle at 15% -10%, rgba(20, 184, 166, 0.08), transparent 40%),
+    radial-gradient(circle at 110% 10%, rgba(59, 130, 246, 0.06), transparent 35%);
+  background-attachment: fixed;
+}
+
+::selection {
+  background: rgba(45, 212, 191, 0.35);
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #24345a transparent;
+}
+
+@layer components {
+  .panel {
+    @apply rounded-xl border border-ink-600/70 bg-ink-850/80 backdrop-blur-sm;
+  }
+  .panel-hover {
+    @apply transition duration-200 hover:border-teal-500/40 hover:shadow-glow;
+  }
+  .label {
+    @apply text-[11px] font-semibold uppercase tracking-[0.14em] text-slate-500;
+  }
+  .input {
+    @apply w-full rounded-lg border border-ink-600 bg-ink-900 px-3 py-2 text-sm text-slate-100 placeholder:text-slate-600
+      outline-none transition focus:border-teal-500/70 focus:ring-2 focus:ring-teal-500/20;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg px-3.5 py-2 text-sm font-medium transition
+      disabled:cursor-not-allowed disabled:opacity-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-400/60;
+  }
+  .btn-primary {
+    @apply btn bg-teal-500 text-ink-950 hover:bg-teal-400;
+  }
+  .btn-ghost {
+    @apply btn border border-ink-600 bg-ink-800/60 text-slate-200 hover:border-teal-500/50 hover:text-teal-300;
+  }
+  .btn-danger {
+    @apply btn border border-alert-500/40 bg-alert-500/10 text-alert-400 hover:bg-alert-500/20;
+  }
+  .table-head th {
+    @apply sticky top-0 z-10 bg-ink-850 px-3 py-2.5 text-left text-[11px] font-semibold uppercase tracking-wider text-slate-500;
+  }
+  .table-row td {
+    @apply border-t border-ink-700/70 px-3 py-2.5 align-middle;
+  }
+  .table-row {
+    @apply transition-colors hover:bg-teal-500/[0.04];
+  }
+  .mono {
+    @apply font-mono;
+  }
+}
